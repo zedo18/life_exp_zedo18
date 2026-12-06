@@ -72,6 +72,7 @@ head(emma, 10)
 ```
 
 2.  **Tokenization**
+Tokenization breaks the original text into individual words
 
 We will use `unnest_tokens()` to separate each line of Emma into individual words. This will make it possible to compare the words with sentiment lexicons.
 
