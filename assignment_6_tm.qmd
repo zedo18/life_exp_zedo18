@@ -39,6 +39,7 @@ Use the **`tidytext`** package and three different **sentiment lexicons** (`nrc`
 
 1.  **Data Preparation**
 
+
 We will use the `austen_books()` dataset from the `janeaustenr` package. First, we will inspect the dataset and identify the available books. # Prepare Emma's text by identifying chapters and numbering each line.
 
 ```{r}
@@ -88,6 +89,7 @@ head(emma_words, 10)
 3.  **Sentiment Analysis**
 
 The NRC lexicon identifies words associated with different emotions
+The Bing lexicon classifies words as either positive or negative. In this analysis, we focus on positive words to explore how positive language appears throughout Jane Austen's Emma. We count the most frequent positive words and visualize them using a bar chart and word cloud.
 ```{r}
 library(textdata)
 
