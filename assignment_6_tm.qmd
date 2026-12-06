@@ -15,10 +15,6 @@ knitr::opts_chunk$set(echo       = TRUE,
 ggplot2::theme_set(ggplot2::theme_bw() + ggplot2::theme(strip.background = ggplot2::element_rect(fill = "white")))
 ```
 
-
-
-
-
 ### **Instructions**
 
 Complete the following exercises using the appropriate packages in R. Ensure that your solutions are optimized and use functional programming principles where applicable.
@@ -35,7 +31,6 @@ library(wordcloud)
 library(RColorBrewer)
 ```
 
-
 #### **Objective**:
 
 Use the **`tidytext`** package and three different **sentiment lexicons** (`nrc`, `afinn`, `bing`) to explore **positive/joyful words** in *Emma* by Jane Austen. You will tokenize the text, apply sentiment filters, visualize frequent sentiment words using `ggplot2`, and create a word cloud.
@@ -44,8 +39,7 @@ Use the **`tidytext`** package and three different **sentiment lexicons** (`nrc`
 
 1.  **Data Preparation**
 
-
-We will use the `austen_books()` dataset from the `janeaustenr` package. First, we will inspect the dataset and identify the available books.
+We will use the `austen_books()` dataset from the `janeaustenr` package. First, we will inspect the dataset and identify the available books. # Prepare Emma's text by identifying chapters and numbering each line.
 
 ```{r}
 # Load Jane Austen's books
@@ -57,7 +51,7 @@ glimpse(austen_data)
 # Identify the available books
 unique(austen_data$book)
 
-# We will filter the dataset to include only *Emma*. We will then group the text by book, create a line number for each line, and identify chapter boundaries using regular expressions.
+# We will filter the dataset to include only *Emma*. We will then group the text by book, create a line number for each line, and identify chapter boundaries using regular expressions. Rendering
 
 
 emma <- austen_data |>
@@ -79,8 +73,6 @@ head(emma, 10)
 
 2.  **Tokenization**
 
-
-
 We will use `unnest_tokens()` to separate each line of Emma into individual words. This will make it possible to compare the words with sentiment lexicons.
 
 ```{r}
@@ -91,7 +83,6 @@ emma_words <- emma |>
 # Inspect the tokenized data
 head(emma_words, 10)
 ```
-    
 
 3.  **Sentiment Analysis**
 
@@ -110,6 +101,7 @@ nrc_joy <- nrc_lexicon |>
 head(nrc_joy)
 
 ```
+
 4.  **Push to GitHub**
 
     - Push your complete rendred qmd (`.html` file) to a **GitHub repository**.
