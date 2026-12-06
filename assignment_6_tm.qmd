@@ -86,6 +86,7 @@ head(emma_words, 10)
 
 3.  **Sentiment Analysis**
 
+The NRC lexicon identifies words associated with different emotions
 ```{r}
 library(textdata)
 
